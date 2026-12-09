@@ -33,6 +33,7 @@ Reproduce real CVEs in MVL and demonstrate compile-time or design-level rejectio
 | CVE-2023-44487 | Rapid Reset | Resource exhaustion | Bounded resource pools, rate limiting |
 | CVE-2024-3402 | LangChain | Prompt injection | IFC labels on untrusted data (R4) |
 | CVE-2025-68260 | Rust Binder | Race condition | Actor model, no shared mutable state (R1) |
+| CVE-2026-35357 | uutils cp permissive creation | Permission ordering (TOCTOU family) | Atomic create-with-mode, no post-hoc chmod (R7, design-level) |
 
 **Goal:** "MVL would have prevented CVE-XXXX-YYYY"
 
